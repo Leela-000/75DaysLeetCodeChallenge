@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0739-daily-temperatures) |
+| [0832-flipping-an-image](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0832-flipping-an-image) |
 | [0877-stone-game](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0977-squares-of-a-sorted-array) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
+| [0832-flipping-an-image](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0832-flipping-an-image) |
 | [0876-middle-of-the-linked-list](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0977-squares-of-a-sorted-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0074-search-a-2d-matrix) |
+| [0832-flipping-an-image](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0832-flipping-an-image) |
 | [1672-richest-customer-wealth](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/1672-richest-customer-wealth) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Linked List
@@ -357,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0287-find-the-duplicate-number) |
+| [0832-flipping-an-image](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0832-flipping-an-image) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/3514-number-of-unique-xor-triplets-ii) |
 ## Divide and Conquer
@@ -438,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/0832-flipping-an-image) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/1389-create-target-array-in-the-given-order) |
 | [1920-build-array-from-permutation](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Leela-000/75DaysLeetCodeChallenge/tree/master/1929-concatenation-of-array) |
